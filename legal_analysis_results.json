@@ -1,0 +1,133 @@
+[
+  {
+    "dokument": "Mietvertrag",
+    "wortanzahl": 194,
+    "zusammenfassung": "MIETVERTRAG\n\nDieser Mietvertrag wird geschlossen zwischen Herrn Thomas Bauer, geboren am 12.05.1985,\nwohnhaft in der Hauptstraße 5, 80331 München (nachfolgend: Mieter) und der Stadthaus\nImmobilien GmbH, vertreten durch Frau Sandra Klein (nachfolgend: Vermieter). Die Gesamtfläche beträgt 102 Quadratmeter. Die gesetzliche Kündigungsfrist beträgt 3 Monate zum Monatsende. Die Gesamtmiete\nbeläuft sich auf 2.020,00 Euro pro Monat, zahlbar bis zum 3.",
+    "kompressionsrate": "30.4%",
+    "entitaeten": {
+      "betraege": [
+        "1.800,00",
+        "220,00",
+        "2.020,00",
+        "5.400,00"
+      ],
+      "daten": [
+        "12.05.1985",
+        "01.09.2026"
+      ],
+      "parteien": [
+        "Thomas Bauer",
+        "Sandra Klein"
+      ],
+      "fristen": [
+        [
+          "3",
+          "Monate"
+        ],
+        [
+          "5",
+          "Jahre"
+        ]
+      ],
+      "paragrafen": [
+        "Mietobjekt",
+        "Mietdauer",
+        "Mietzins",
+        "Kaution",
+        "Tierhaltung",
+        "Schönheitsreparaturen"
+      ]
+    }
+  },
+  {
+    "dokument": "Arbeitsvertrag",
+    "wortanzahl": 202,
+    "zusammenfassung": "Markus Hoffmann\n(nachfolgend: Arbeitgeber) und Herrn Jean Martin Razafindriatsara,\ngeboren am 21.06.1981, wohnhaft in München (nachfolgend: Arbeitnehmer)\nwird folgender Arbeitsvertrag geschlossen:\n\n§1 Beginn und Art der Tätigkeit\nDas Arbeitsverhältnis beginnt am 01.10.2026. Beginn und Ende\nder Arbeitszeit werden im gegenseitigen Einvernehmen festgelegt. Während der Probezeit kann das\nArbeitsverhältnis mit einer Frist von 2 Wochen gekündigt werden. Nach der Probezeit gilt die gesetzliche Kündigungsfrist von 4 Wochen.",
+    "kompressionsrate": "32.7%",
+    "entitaeten": {
+      "betraege": [
+        "4.500,00",
+        "54.000,00"
+      ],
+      "daten": [
+        "21.06.1981",
+        "01.10.2026"
+      ],
+      "parteien": [
+        "Markus Hoffmann",
+        "Jean Martin Razafindriatsara"
+      ],
+      "fristen": [
+        [
+          "3",
+          "Tage"
+        ],
+        [
+          "6",
+          "Monate"
+        ],
+        [
+          "2",
+          "Wochen"
+        ],
+        [
+          "4",
+          "Wochen"
+        ],
+        [
+          "28",
+          "Arbeitstage"
+        ]
+      ],
+      "paragrafen": [
+        "Beginn und Art der Tätigkeit",
+        "Arbeitszeit",
+        "Vergütung",
+        "Probezeit und Kündigung",
+        "Urlaub",
+        "Geheimhaltung"
+      ]
+    }
+  },
+  {
+    "dokument": "Kaufvertrag",
+    "wortanzahl": 164,
+    "zusammenfassung": "Anna Müller (nachfolgend: Verkäufer)\nund der Industrie Holding GmbH, Landsberger Straße 300, 80687 München,\nvertreten durch Herrn Peter Schmidt (nachfolgend: Käufer)\nwird folgender Kaufvertrag abgeschlossen:\n\n§1 Vertragsgegenstand\nDer Verkäufer überträgt dem Käufer eine unbefristete Lizenz für die\nKI-Analysesoftware 'DataInsight Pro Version 3.0' inkl. 19% MwSt = 101.150,00 Euro brutto). Zahlung: 40.000,00 Euro bei Vertragsunterzeichnung bis 15.07.2026,\n45.000,00 Euro bei Lieferung bis 01.09.2026. Verlängerung möglich für 8.500,00 Euro pro Jahr.",
+    "kompressionsrate": "42.1%",
+    "entitaeten": {
+      "betraege": [
+        "85.000,00",
+        "101.150,00",
+        "40.000,00",
+        "45.000,00",
+        "8.500,00"
+      ],
+      "daten": [
+        "15.07.2026",
+        "01.09.2026"
+      ],
+      "parteien": [
+        "Anna Müller",
+        "Peter Schmidt"
+      ],
+      "fristen": [
+        [
+          "24",
+          "Monate"
+        ],
+        [
+          "14",
+          "Tage"
+        ]
+      ],
+      "paragrafen": [
+        "Vertragsgegenstand",
+        "Kaufpreis",
+        "Lieferung",
+        "Gewährleistung",
+        "Support",
+        "Gerichtsstand"
+      ]
+    }
+  }
+]
